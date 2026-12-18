@@ -64,32 +64,23 @@ This work is licensed under [Creative Commons Attribution 4.0 International (CC 
 
 If you use Tau-class in your document, a sentence such as *"This [document type] was typeset in LaTeX with the tau class"* is a great way to acknowledge it.
 
+## More Work
+
+Liked Tau-class? Check out **rho-class**, made for complex research articles:
+[Overleaf template](https://www.overleaf.com/latex/templates/rho-class-research-article-template/bpgjxjjqhtfy)
+
 ## Support and Contact
 
 Coffee keeps the author awake and helps create better LaTeX templates. If you enjoy the class, you can support the work on [PayPal](https://www.paypal.me/GuillermoJimeenez).
 
 Found a bug or have an idea for a new feature? Open an [issue](https://github.com/MemoJimenez/Tau-class/issues) or reach out:
 
-<table>
-  <tr>
-    <td align="center" valign="top">
-      <img src="https://github.com/MemoJimenez.png" width="180" alt="Guillermo Jimenez" style="border-radius:50%">
-    </td>
-    <td valign="middle">
-      <b>Guillermo Jimenez, BSc</b><br><br>
-      <b>Instagram:</b> <a href="https://www.instagram.com/memo.notess">@memo.notess</a><br>
-      <b>Email:</b> <a href="mailto:memo.notess1@gmail.com">memo.notess1@gmail.com</a><br>
-      <b>Website:</b> <a href="https://memonotess1.wixsite.com/memonotess">memonotess1.wixsite.com/memonotess</a>
-    </td>
-  </tr>
-</table>
-
-## More Work
-
-Liked Tau-class? Check out **rho-class**, made for complex research articles:
-[Overleaf template](https://www.overleaf.com/latex/templates/rho-class-research-article-template/bpgjxjjqhtfy)
-
 <p align="center">
-  <br>
-  <b>Enjoy writing with Tau-class!</b>
+  <img src="https://github.com/MemoJimenez.png" width="180" alt="Guillermo Jimenez" style="border-radius:80%">
+</p>
+<p align="center">
+  <b>Guillermo Jimenez, BSc</b><br>
+  <b>Instagram:</b> <a href="https://www.instagram.com/memo.notess">@memo.notess</a> ·
+  <b>Email:</b> <a href="mailto:memo.notess1@gmail.com">memo.notess1@gmail.com</a> ·
+  <b>Website:</b> <a href="https://memonotess1.wixsite.com/memonotess">memonotess1.wixsite.com/memonotess</a>
 </p>
